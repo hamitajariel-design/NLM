@@ -1,0 +1,8 @@
+--only-binary :all: 
+
+pyarrow==22.0.0
+streamlit
+transformers
+torch
+pandas
+numpy
